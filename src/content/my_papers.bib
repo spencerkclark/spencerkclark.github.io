@@ -170,7 +170,7 @@
 }
 
 @article{Cla2025,
-  title = {{{ACE2-SOM}}: {{Coupling}} an {{ML Atmospheric Emulator}} to a {{Slab Ocean}} and {{Learning}} the {{Sensitivity}} of {{Climate}} to {{Changed CO2}}},
+  title = {{{ACE2-SOM}}: {{Coupling}} an {{ML Atmospheric Emulator}} to a {{Slab Ocean}} and {{Learning}} the {{Sensitivity}} of {{Climate}} to {{Changed CO$_2$}}},
   shorttitle = {{{ACE2-SOM}}},
   author = {Clark, Spencer K. and {Watt-Meyer}, Oliver and Kwa, Anna and McGibbon, Jeremy and Henn, Brian and Perkins, W. Andre and Wu, Elynn and Harris, Lucas M. and Bretherton, Christopher S.},
   year = 2025,
@@ -206,24 +206,6 @@
   copyright = {http://creativecommons.org/licenses/by-nc-nd/4.0/},
   langid = {english},
   file = {/Users/spencer/Zotero/storage/ZNLT2587/Duncan et al. - 2024 - Application of the AI2 Climate Emulator to E3SMv2's Global Atmosphere Model, With a Focus on Precipi.pdf}
-}
-
-@unpublished{Dun2025,
-  title = {{{SamudrACE}}: {{Fast}} and {{Accurate Coupled Climate Modeling}} with {{3D Ocean}} and {{Atmosphere Emulators}}},
-  shorttitle = {{{SamudrACE}}},
-  author = {Duncan, James P. C. and Wu, Elynn and Dheeshjith, Surya and Subel, Adam and Arcomano, Troy and Clark, Spencer K. and Henn, Brian and Kwa, Anna and McGibbon, Jeremy and Perkins, W. Andre and Gregory, William and {Fernandez-Granda}, Carlos and Busecke, Julius and {Watt-Meyer}, Oliver and Hurlin, William J. and Adcroft, Alistair and Zanna, Laure and Bretherton, Christopher},
-  year = 2025,
-  month = sep,
-  number = {arXiv:2509.12490},
-  eprint = {2509.12490},
-  primaryclass = {physics},
-  publisher = {arXiv},
-  doi = {10.48550/arXiv.2509.12490},
-  urldate = {2025-09-30},
-  abstract = {Traditional numerical global climate models simulate the full Earth system by exchanging boundary conditions between separate simulators of the atmosphere, ocean, sea ice, land surface, and other geophysical processes. This paradigm allows for distributed development of individual components within a common framework, unified by a coupler that handles translation between realms via spatial or temporal alignment and flux exchange. Following a similar approach adapted for machine learning-based emulators, we present SamudrACE: a coupled global climate model emulator which produces centuries-long simulations at 1-degree horizontal, 6-hourly atmospheric, and 5-daily oceanic resolution, with 145 2D fields spanning 8 atmospheric and 19 oceanic vertical levels, plus sea ice, surface, and top-of-atmosphere variables. SamudrACE is highly stable and has low climate biases comparable to those of its components with prescribed boundary forcing, with realistic variability in coupled climate phenomena such as ENSO that is not possible to simulate in uncoupled mode.},
-  archiveprefix = {arXiv},
-  keywords = {Computer Science - Machine Learning,Physics - Atmospheric and Oceanic Physics},
-  file = {/Users/spencer/Zotero/storage/3UQ3NL2W/Duncan et al. - 2025 - SamudrACE Fast and Accurate Coupled Climate Modeling with 3D Ocean and Atmosphere Emulators.pdf;/Users/spencer/Zotero/storage/UZ3V5QJP/2509.html}
 }
 
 @article{Gue2024,
@@ -442,24 +424,6 @@
   file = {/Users/spencer/Zotero/storage/6AWQ8HJF/Narinesingh et al. - 2020 - Atmospheric blocking in an aquaplanet and the impa.pdf;/Users/spencer/Zotero/storage/XT9EMWZL/wcd-1-293-2020.html}
 }
 
-@unpublished{Per2025,
-  title = {{{HiRO-ACE}}: {{Fast}} and Skillful {{AI}} Emulation and Downscaling Trained on a 3 Km Global Storm-Resolving Model},
-  shorttitle = {{{HiRO-ACE}}},
-  author = {Perkins, W. Andre and Kwa, Anna and McGibbon, Jeremy and Arcomano, Troy and Clark, Spencer K. and {Watt-Meyer}, Oliver and Bretherton, Christopher S. and Harris, Lucas M.},
-  year = 2025,
-  month = dec,
-  number = {arXiv:2512.18224},
-  eprint = {2512.18224},
-  primaryclass = {physics},
-  publisher = {arXiv},
-  doi = {10.48550/arXiv.2512.18224},
-  urldate = {2025-12-25},
-  abstract = {Kilometer-scale simulations of the atmosphere are an important tool for assessing local weather extremes and climate impacts, but computational expense limits their use to small regions, short periods, and limited ensembles. Machine learning offers a pathway to efficiently emulate these high-resolution simulations. Here we introduce HiRO-ACE, a two-stage AI modeling framework combining a stochastic version of the Ai2 Climate Emulator (ACE2S) with diffusion-based downscaling (HiRO) to generate 3 km precipitation fields over arbitrary regions of the globe. Both components are trained on data derived from a decade of atmospheric simulation by X-SHiELD, a 3 km global storm-resolving model. HiRO performs a 32x downscaling--generating 3 km 6-hourly precipitation from coarse 100 km inputs by training on paired high-resolution and coarsened X-SHiELD outputs. ACE2S is a \$1\textasciicircum\textbackslash circ \textbackslash times 1\textasciicircum\textbackslash circ\$ (\$\textbackslash sim\$100 km) stochastic autoregressive global atmosphere emulator that maintains grid-scale precipitation variability consistent with coarsened X-SHiELD, enabling its outputs to be ingested by HiRO without additional tuning. HiRO-ACE reproduces the distribution of extreme precipitation rates through the 99.99th percentile, with time-mean precipitation biases below 10\% almost everywhere. The framework generates plausible tropical cyclones, fronts, and convective events from poorly resolved coarse inputs. Its computational efficiency allows generation of 6-hourly high-resolution regional precipitation for decades of simulated climate within a single day using one H100 GPU, while the probabilistic design enables ensemble generation for quantifying uncertainty. This establishes an AI-enabled pathway for affordably leveraging the realism of expensive km-scale simulations to support local climate adaptation planning and extreme event risk assessment.},
-  archiveprefix = {arXiv},
-  keywords = {Physics - Atmospheric and Oceanic Physics},
-  file = {/Users/spencer/Zotero/storage/SABQ8832/Perkins et al. - 2025 - HiRO-ACE Fast and skillful AI emulation and downscaling trained on a 3 km global storm-resolving mo.pdf;/Users/spencer/Zotero/storage/ZB9L9P73/2512.html}
-}
-
 @article{San2023b,
   title = {Improving the {{Reliability}} of {{ML-Corrected Climate Models With Novelty Detection}}},
   author = {Sanford, Clayton and Kwa, Anna and {Watt-Meyer}, Oliver and Clark, Spencer K. and Brenowitz, Noah and McGibbon, Jeremy and Bretherton, Christopher},
@@ -614,4 +578,141 @@
   booktitle={NeurIPS 2022 Workshop on Tackling Climate Change with Machine Learning},
   url={https://www.climatechange.ai/papers/neurips2022/10},
   year={2022}
+}
+
+@article{Cla2026,
+  title = {Disentangling the {{Effects}} of {{Sea Surface Temperature}} and {{CO$_2$}} in {{Global Machine Learned Weather-Climate Emulators}}},
+  author = {Clark, Spencer K. and Arcomano, Troy and Duncan, James P. C. and Henn, Brian and Kwa, Anna and McGibbon, Jeremy and Perkins, W. Andre and Wu, Elynn and Harris, Lucas M. and {Watt-Meyer}, Oliver and Bretherton, Christopher S.},
+  year = 2026,
+  journal = {Journal of Geophysical Research: Machine Learning and Computation},
+  volume = {3},
+  number = {6},
+  pages = {e2026JH001571},
+  issn = {2993-5210},
+  doi = {10.1029/2026JH001571},
+  urldate = {2026-12-21},
+  abstract = {While previous versions of the Ai2 Climate Emulator (ACE) have been trained with CO2 as a forcing, they are only accurate within a narrow range of scenarios, for example, climate over the last 80 years forced by observed sea surface temperature (SST), sea ice, and CO2 (AMIP), or equilibrium or near-equilibrium climates with CO2 concentrations ranging from 1\texttimes{} to 4\texttimes{} that of the present day. Attempting to simulate climate forced by AMIP SST perturbed by +4 K, or the response to an abrupt quadrupling of CO2, results in unphysical behavior. We attribute this to these models being trained on data sets where the SST and CO2 are correlated, limiting their ability to accurately learn their separate effects. In this study we introduce a new class of ``random-CO2'' reference simulations where the SST and CO2 are prescribed to vary independently. We train ACE on a balance of AMIP, equilibrium-climate, and random-CO2 data, with a total energy conservation constraint for improved interpretability. It is data-efficient and not only accurately emulates its reference model in scenarios in which previous models excelled, but also scenarios like AMIP +4 K and slab-ocean-coupled abrupt 4 \texttimes{} CO2 where they did not. However, it is not yet a full-fledged AI climate model; it has simplified or prescribed representations of other Earth system components like the ocean, land, and sea ice, and it does not expose other known climate drivers as forcings. As configured here, it also relies solely on physics-based model output for training data, inheriting that model's observational biases.},
+  langid = {english},
+  keywords = {abrupt 4xCO2,AMIP +4 K,climate emulator,climate sensitivity,slab ocean model},
+  file = {/Users/spencer/Zotero/storage/Y87E62PR/Clark et al. - 2026 - Disentangling the Effects of Sea Surface Temperature and CO2 in Global Machine Learned Weather-Clima.pdf;/Users/spencer/Zotero/storage/SFRIYKP3/2026JH001571.html}
+}
+
+@article{Dun2026,
+  title = {{{SamudrACE}}: {{Fast}} and {{Accurate Coupled Climate Modeling With 3D Ocean}} and {{Atmosphere Emulators}}},
+  shorttitle = {{{SamudrACE}}},
+  author = {Duncan, James P. C. and Wu, Elynn and Dheeshjith, Surya and Subel, Adam and Arcomano, Troy and Clark, Spencer K. and Henn, Brian and Kwa, Anna and McGibbon, Jeremy and Perkins, W. Andre and Gregory, William and {Fernandez-Granda}, Carlos and Busecke, Julius and {Watt-Meyer}, Oliver and Hurlin, William J. and Adcroft, Alistair and Zanna, Laure and Bretherton, Christopher},
+  year = 2026,
+  month = jun,
+  volume = {53},
+  number = {11},
+  pages = {e2025GL119340},
+  doi = {10.1029/2025GL119340},
+  urldate = {2026-12-21},
+  journal = {Geophysical Research Letters},
+  abstract = {SamudrACE is an AI emulator of the GFDL CM4 coupled global climate model (GCM), trained on 150~years of pre-industrial output Like traditional coupled GCMs, SamudrACE's components were developed ...},
+  langid = {english},
+  file = {/Users/spencer/Zotero/storage/FB35ELD4/Duncan et al. - SamudrACE Fast and Accurate Coupled Climate Modeling With 3D Ocean and Atmosphere Emulators.pdf}
+}
+
+@article{Gre2026,
+  title = {{{FloeNet}}: {{A Mass}}-{{Conserving Global Sea Ice Emulator That Generalizes Across Climates}}},
+  shorttitle = {{{FloeNet}}},
+  author = {Gregory, William and Bushuk, Mitchell and Duncan, James and Wu, Elynn and Subel, Adam and Clark, Spencer K. and Hurlin, Bill and {Watt-Meyer}, Oliver and Adcroft, Alistair and Bretherton, Chris and Zanna, Laure},
+  year = 2026,
+  month = jul,
+  volume = {53},
+  number = {14},
+  pages = {e2026GL122981},
+  doi = {10.1029/2026GL122981},
+  urldate = {2026-12-21},
+  journal = {Geophysical Research Letters},
+  abstract = {FloeNet is a mass-conserving graph neural network sea ice emulator that learns both dynamics and thermodynamics of the SIS2 sea ice model FloeNet is trained on SIS2 data in a present-day climate ...},
+  langid = {english},
+  file = {/Users/spencer/Zotero/storage/MVMLUI6F/Gregory et al. - FloeNet A Mass‐Conserving Global Sea Ice Emulator That Generalizes Across Climates.pdf}
+}
+
+@article{Per2026,
+  title = {{{HiRO-ACE}}: {{Fast}} and {{Skillful AI Emulation}} and {{Downscaling Trained}} on a 3 km {{Global Storm-Resolving Model}}},
+  shorttitle = {{{HiRO-ACE}}},
+  author = {Perkins, W. Andre and Kwa, Anna and McGibbon, Jeremy and Arcomano, Troy and Clark, Spencer K. and {Watt-Meyer}, Oliver and Bretherton, Christopher S. and Harris, Lucas M.},
+  year = 2026,
+  journal = {Journal of Advances in Modeling Earth Systems},
+  volume = {18},
+  number = {12},
+  pages = {e2026MS005870},
+  issn = {1942-2466},
+  doi = {10.1029/2026MS005870},
+  urldate = {2026-12-21},
+  abstract = {Kilometer-scale simulations of the atmosphere are an important tool for assessing local weather extremes and climate impacts, but computational expense limits their use to small regions, short periods, and limited ensembles. Machine learning offers a pathway to efficiently emulate these high-resolution simulations. We introduce HiRO-ACE, a two-stage AI modeling framework combining a stochastic version of the Ai2 Climate Emulator (ACE2S) with diffusion-based downscaling (HiRO) to generate 3 km precipitation fields over arbitrary regions of the globe. Both components are trained on data derived from a decade of atmospheric simulation by X-SHiELD, a 3 km global storm-resolving model. HiRO performs a 32x downscaling---generating 3 km 6-hourly precipitation from coarse 100 km inputs by training on paired high-resolution and coarsened X-SHiELD outputs. ACE2S is a \textbackslash 1\textasciicircum\textbackslash circ\textbackslash times 1\textasciicircum\textbackslash circ\textbackslash{} ( 100 km) stochastic autoregressive global atmosphere emulator that maintains grid-scale precipitation variability consistent with coarsened X-SHiELD, enabling its outputs to be ingested by HiRO without additional tuning. HiRO-ACE closely reproduces the distribution of extreme precipitation rates through the 99.99th percentile, with time-mean precipitation biases below 10\% almost everywhere. The framework generates plausible tropical cyclones, fronts, and convective events from poorly resolved coarse inputs. Its computational efficiency allows generation of 6-hourly high-resolution regional precipitation for decades of simulated climate within a single day using one H100 GPU, while the probabilistic design enables ensemble generation for quantifying uncertainty. This establishes an AI-enabled pathway for affordably leveraging the realism of expensive km-scale simulations to support local climate adaptation planning and extreme event risk assessment.},
+  langid = {english},
+  keywords = {climate modeling,downscaling,emulation,global storm-resolving model,machine learning},
+  file = {/Users/spencer/Zotero/storage/28HXKTAF/Perkins et al. - 2026 - HiRO-ACE Fast and Skillful AI Emulation and Downscaling Trained on a 3 km Global Storm-Resolving Mo.pdf;/Users/spencer/Zotero/storage/A9IKVYNL/2026MS005870.html}
+}
+
+@unpublished{Beu2026,
+  title = {Artificial Intelligence Pathways from Weather to Climate},
+  author = {Beucler, Tom and Neelin, J. David and Su, Hui and Asthana, Shivanshi and Bretherton, Chris and Chapman, Will and Christopoulos, Costa and Clark, Spencer K. and Grover, Aditya and {Lopez-Gomez}, Ignacio and Schneider, Tapio and Subel, Adam and {Watt-Meyer}, Oliver},
+  year = 2026,
+  month = oct,
+  eprint = {2610.09770},
+  journal = {Submitted to Science Advances},
+  primaryclass = {physics.ao-ph},
+  publisher = {arXiv},
+  doi = {10.48550/arXiv.2610.09770},
+  urldate = {2026-12-21},
+  abstract = {Deep learning has made rapid advances in weather forecasting: autoregressive models trained on atmospheric reanalyses now rival dynamical models across nowcasting, medium-range, and subseasonal-to-seasonal lead times, producing well-calibrated ensemble forecasts at reduced cost. We review these advances and consider their extension to climate horizons, where the challenge shifts from initial-condition skill to producing reliable statistical responses under altered forcings. AI-powered climate prediction systems must produce credible forced responses to drivers (e.g., greenhouse gases, land-use change) typically outside the observed record. We propose two minimum requirements for AI in climate modeling: (i) external forcing agents must enter explicitly enough to support interventions in which they vary independently; and (ii) robustness must be stress-tested in out-of-distribution regimes, including extremes and counterfactual trajectories. Using leading AI autoregressive emulators and hybrid physics-AI models, we identify development and coupling challenges. Comparing the reported throughput of these models with that of GPU-ported dynamical models highlights how AI can reduce time-to-solution by advancing only the target variables at the required resolution and using longer time steps, rather than integrating a full high-frequency, multivariate state. Diverse AI downscaling strategies can partially substitute for explicit fine-scale resolution, paving the way toward inexpensive local hazard assessment across prediction horizons.},
+  archiveprefix = {arXiv},
+  keywords = {Computer Science - Artificial Intelligence,Computer Science - Machine Learning,Physics - Atmospheric and Oceanic Physics},
+  file = {/Users/spencer/Zotero/storage/3TWNF79N/Beucler et al. - 2026 - Artificial intelligence pathways from weather to climate.pdf;/Users/spencer/Zotero/storage/A6RWXIE3/2610.html}
+}
+
+@unpublished{Dun2026a,
+  title = {Toward {{CMIP-ready Global Coupled Climate Model Emulation}} with {{SamudrACE2}}},
+  author = {Duncan, James P. C. and Arcomano, Troy and Clark, Spencer K. and Wu, Elynn and Henn, Brian and Kwa, Anna and McGibbon, Jeremy and Perkins, W. Andre and Subel, Adam and Dheeshjith, Surya and Hurlin, William J. and Bushuk, Mitchell and Adcroft, Alistair and Bretherton, Christopher and Zanna, Laure and {Watt-Meyer}, Oliver},
+  year = 2026,
+  month = dec,
+  eprint = {2612.27511},
+  primaryclass = {physics.ao-ph},
+  publisher = {arXiv},
+  doi = {10.48550/arXiv.2612.27511},
+  urldate = {2026-12-21},
+  journal = {Preprint},
+  abstract = {Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models. We present SamudrACE2, a second generation coupled global climate model emulator trained on simulation outputs from NOAA Geophysical Fluid Dynamics Laboratory's CM4.0. SamudrACE2 can produce realistic trajectories under both pre-industrial control and 1\%-increasing CO2 forcing scenarios and generalizes to periods of low and high CO2 concentrations that were held-out from its training set. In fully coupled abrupt 4xCO2 simulations we show that SamudrACE2 approximately matches CM4.0's atmosphere and ocean response in 90-day rollouts. This is enabled by three key updates in SamudrACE2: 1) Combined training on pre-industrial control and 1\%-increasing CO2 simulation outputs as well as training SamudrACE2's atmosphere component following Clark et al. (2026) to disentangle the effects of sea surface temperature and CO2. 2) Modifying SamudrACE2's ocean component to use residual prediction of the 3D potential temperature, resulting in a more accurate ocean thermodynamic evolution. 3) Enforcing global energy conservation via temperature corrections in both the atmosphere and the ocean, where the correction balances the energy flux at the ocean surface. Together these developments represent a new milestone in coupled global climate model emulation on the path toward CMIP DECK-readiness. However, deviations emerge in a 150-year abrupt 4xCO2 run, particularly in the vertical distribution of ocean heat uptake. During the first 20 years, SamudrACE2 warms the upper 300 m of the ocean too slowly and places excess heat between 300 m and 2000 m, suggesting that additional innovation may be necessary in training data, model architecture, and/or physical constraints for best generalizability.},
+  archiveprefix = {arXiv},
+  keywords = {Computer Science - Machine Learning,Physics - Atmospheric and Oceanic Physics},
+  file = {/Users/spencer/Zotero/storage/JA5CEBN5/Duncan et al. - 2026 - Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2.pdf;/Users/spencer/Zotero/storage/3ZJ4IGQK/2612.html}
+}
+
+@unpublished{Kwa2026,
+  title = {Extreme Events and Statistics in an {{AI}} Emulator of a Global Storm-Resolving Model},
+  author = {Kwa, Anna and Perkins, W. Andre and Arcomano, Troy and Brenowitz, Noah D. and Bretherton, Christopher S. and Clark, Spencer K. and Harris, Lucas M. and McGibbon, Jeremy and Pritchard, Michael S. and {Watt-Meyer}, Oliver},
+  year = 2026,
+  month = oct,
+  eprint = {2610.17693},
+  journal = {Submitted to Journal of Geophysical Research: Machine Learning and Computation},
+  primaryclass = {physics.ao-ph},
+  publisher = {arXiv},
+  doi = {10.48550/arXiv.2610.17693},
+  urldate = {2026-12-21},
+  abstract = {We present HiRO-ACEv2 (High Resolution Output Ai2 Climate Emulator), a two-stage framework for AI emulation of the 3\textasciitilde km resolution X-SHiELD global storm-resolving model (GSRM), and highlight its ability to generate large ensembles of data for studying the characteristics of tropical cyclones and extreme events in high-resolution simulations at an inference computational cost over 300 times lower than that of traditional numerical GSRMs. HiRO-ACEv2 expands upon the precipitation-only HiRO-ACEv1 model to generate coherent precipitation, 10\textasciitilde m winds, and sea level pressure outputs, enabling a broader range of events to be simulated at high-resolution. Fine-resolution predictions are generated by running an autoregressive emulator of coarsened X-SHiELD at 100 km, whose multivariate outputs are regionally downscaled to 3\textasciitilde km resolution via a separately trained diffusion model. Particular importance is placed on capturing the statistics of extreme events during the diffusion downscaling step. Our ability to match the tails of distributions and generate realistic-looking extreme events in both the `perfect prediction' case as well as in free-running emulator rollouts is improved via the use of multiple denoisers at inference time and several updates to the data sampling, noise sampling, and loss weighting during training. HiRO-ACEv2 closely matches the high-resolution reference distributions of precipitation and near-surface winds out to their 99.9999th percentile values, and broadly tracks the reference distribution of tropical cyclone intensities.},
+  archiveprefix = {arXiv},
+  keywords = {Physics - Atmospheric and Oceanic Physics},
+  file = {/Users/spencer/Zotero/storage/XLVQFB7Z/Kwa et al. - 2026 - Extreme events and statistics in an AI emulator of a global storm-resolving model.pdf;/Users/spencer/Zotero/storage/S8ERITDY/2610.html}
+}
+
+@report{McG2026,
+  title = {Stochastic Climate Emulation at Reduced Cost with {{ACE2}}.5-{{ERA5}}},
+  author = {McGibbon, Jeremy and Arcomano, Troy and Bretherton, Christopher S. and Clark, Spencer K. and Duncan, James P. C. and Henn, Brian and Wu, Elynn and {Watt-Meyer}, Oliver},
+  year = 2026,
+  month = dec,
+  eprint = {2611.28315},
+  primaryclass = {physics.ao-ph},
+  publisher = {arXiv},
+  doi = {10.48550/arXiv.2611.28315},
+  urldate = {2026-12-21},
+  journal = {Technical report},
+  abstract = {We introduce ACE2.5-ERA5 (Ai2 Climate Emulator of ERA5, version 2.5), a stochastic autoregressive weather-climate AI model that produces calibrated weather ensembles with realistic small-scale structure on timescales from days to centuries. Its deterministic predecessor, ACE2-ERA5, retains 36\% of its ERA5 target's precipitation spectral power at total wavenumbers 100--179; ACE2.5-ERA5 retains 86\%. In weather forecasts its ensemble spread matches its error to within 4\% from day 3. Time-mean climate is on par with or better than ACE2-ERA5, the precipitation response to ENSO is improved, and the model is stable over 1000 years under repeating climatological forcing. Interannual variability of global mean surface temperature is shown not to be calibrated in either ACE2.5-ERA5 or its predecessor. ACE2.5-ERA5 differs from ACE2-ERA5 in three ways. Noise-conditioned layer normalization, trained with a combined CRPS and spectral energy score loss in place of mean squared error, makes it stochastic. Spectral bottlenecking with grouped convolutions cuts the Spherical Fourier Neural Operator's spectral filter parameters by more than two orders of magnitude and leaves a model a tenth the size of ACE2-ERA5. Its time step is daily rather than 6-hourly. ACE2.5-ERA5 has 3.2x the inference throughput of ACE2-ERA5. A 6-hourly version, which we continue to recommend for forecasting applications, has weather prediction skill similar to ACE2-ERA5. A 4-degree version reaches comparable climate skill at an order of magnitude lower training cost, enabling rapid iteration during development. We release 1-degree daily, 1-degree 6-hourly, and 4-degree daily checkpoints.},
+  archiveprefix = {arXiv},
+  keywords = {Physics - Atmospheric and Oceanic Physics},
+  file = {/Users/spencer/Zotero/storage/IFYSRH2R/McGibbon et al. - 2026 - Stochastic climate emulation at reduced cost with ACE2.5-ERA5.pdf;/Users/spencer/Zotero/storage/RNTE3SKA/2611.html}
 }
