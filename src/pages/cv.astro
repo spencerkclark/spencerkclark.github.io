@@ -1,6 +1,6 @@
 ---
 import Layout from '@/layouts/Layout.astro'
-import { experiences, education, skills, softwareContributions, presentations, reviewService, awards, teaching } from '../data/cv'
+import { experiences, education, skills, softwareContributions, presentations, reviewService, proposalService, awards, teaching } from '../data/cv'
 import CvTimeline from '@/components/ui/CvTimeline.astro'
 import SoftwareList from '@/components/ui/SoftwareList.astro';
 import PresentationList from '@/components/ui/PresentationList.astro';
@@ -129,6 +129,10 @@ const teachingForTimeline = teaching.map(t => ({
 			Peer-reviewed manuscripts for:
 		</p>
 		<ReviewList journals={reviewService} />
+		<p class="text-sm text-base-content/60 mt-6 mb-4">
+			Peer-reviewed proposals for:
+		</p>
+		<ReviewList journals={proposalService} />
 	</section>
 
 	<section class="mb-12">

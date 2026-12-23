@@ -6,7 +6,7 @@ export const profile = {
 	research_areas: [
 		// { title: 'Physics', description: 'Brief description of the research interest', field: 'physics' },
 	],
-	about: 'I am a Senior Research Scientist in the \
+	about: 'I am a Lead Research Scientist in the \
 	[Climate Modeling group](https://allenai.org/climate-modeling) at \
 	the [Allen Institute for Artificial Intelligence](https://allenai.org), \
 	and a member of the [FV3 Team](https://www.gfdl.noaa.gov/fv3/) at the \
@@ -14,9 +14,9 @@ export const profile = {
 	My educational background is in physics and atmospheric science, and I \
 	have experience in traditional physics-based, hybrid machine-learning, \
 	and fully machine-learning-based model development. My current primary \
-	focus is advancing the capabilities of the \
-	[Ai2 Climate Emulator (ACE)](https://github.com/ai2cm/ace) as part of \
-	our 10-person team.'
+	focus is advancing the capabilities of machine-learning-based models of \
+	the climate system, like the \
+	[Ai2 Climate Emulator (ACE)](https://github.com/ai2cm/ace).'
 }
 
 // Set equal to an empty string to hide the icon that you don't want to display

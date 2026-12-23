@@ -1,7 +1,17 @@
 export const experiences = [
+  {
+		company: 'Allen Institute for Artificial Intelligence',
+		time: 'July 2026 - present',
+		title: 'Lead Research Scientist',
+		location: 'Princeton, NJ',
+		description: [
+			'',
+		],
+		logo: '/logos/Ai2.png'
+	},
 	{
 		company: 'Allen Institute for Artificial Intelligence',
-		time: 'January 2023 - present',
+		time: 'January 2023 - June 2026',
 		title: 'Senior Research Scientist',
 		location: 'Princeton, NJ',
 		description: [
@@ -352,6 +362,42 @@ export const presentations = [
     year: 2025,
     type: "Talk"
   },
+  {
+    authors: "Clark, S. K., Arcomano, T., Duncan, James P. C., Henn, B., Kwa, A., McGibbon, J., Perkins, W. A., Wu, E., Harris, L. M., Watt-Meyer, O., Bretherton, C.S.",
+    title: "Disentangling the effects of sea surface temperature and CO2 in global machine learned weather-climate emulators",
+    conference: "NOAA Artificial Intelligence Workshop",
+    location: "Boulder, CO",
+    date: "August 2026",
+    year: 2026,
+    type: "Talk"
+  },
+    {
+    authors: "Clark, S. K., representing the Ai2 Climate Modeling Team",
+    title: "Ai2 Climate Modeling initiatives: seamless emulation and downscaling across climates",
+    conference: "GFDL 71st Anniversary Symposium",
+    location: "Princeton, NJ",
+    date: "October 2026",
+    year: 2026,
+    type: "Talk"
+  },
+  {
+    authors: "Clark, S. K., Arcomano, T., Duncan, James P. C., Henn, B., Kwa, A., McGibbon, J., Perkins, W. A., Wu, E., Harris, L. M., Watt-Meyer, O., Bretherton, C.S.",
+    title: "Disentangling the effects of sea surface temperature and CO2 in global machine learned weather-climate emulators",
+    conference: "What is the Role of Physics in Data-Driven Climate Modeling?",
+    location: "Seattle, WA",
+    date: "November 2026",
+    year: 2026,
+    type: "Virtual talk"
+  },
+  {
+    authors: "Clark, S. K., Arcomano, T., Duncan, James P. C., Henn, B., Kwa, A., McGibbon, J., Perkins, W. A., Wu, E., Harris, L. M., Watt-Meyer, O., Bretherton, C.S.",
+    title: "Disentangling the effects of sea surface temperature and CO2 in global machine learned weather-climate emulators",
+    conference: "AGU Annual Meeting",
+    location: "San Francisco, CA",
+    date: "December 2026",
+    year: 2026,
+    type: "Talk"
+  },
 ];
 
 export const reviewService = [
@@ -364,6 +410,11 @@ export const reviewService = [
   {name: "Nature Climate Change", url: "https://www.nature.com/nclimate/"},
   {name: "Nature Communications", url: "https://www.nature.com/ncomms/"},
   {name: "Quarterly Journal of the Royal Meteorological Society", url: "https://rmets.onlinelibrary.wiley.com/journal/1477870X"},
+];
+
+export const proposalService = [
+  {name: "National Oceanographic and Atmospheric Administration", url: "https://www.noaa.gov"},
+  {name: "National Science Foundation", url: "https://www.nsf.gov"},
 ];
 
 export const awards = [

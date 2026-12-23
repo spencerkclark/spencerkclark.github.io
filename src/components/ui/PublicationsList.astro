@@ -8,6 +8,7 @@ const MY_NAME = "Clark, S. K."; // Adjust to match your formatted style
 const submitted = elements.filter(e => e.type === 'unpublished');
 const journals = elements.filter(e => e.type === 'article');
 const conferences = elements.filter(e => e.type === 'inproceedings' || e.type === 'proceedings');
+const reports = elements.filter(e => e.type === 'report')
 
 // 2. Grouping Helper
 const groupByYear = (items) => {
@@ -22,7 +23,8 @@ const groupByYear = (items) => {
 const sections = [
   { title: "Submitted Articles & Preprints", data: groupByYear(submitted) },
   { title: "Journal Articles", data: groupByYear(journals) },
-  { title: "Conference Proceedings", data: groupByYear(conferences) }
+  { title: "Conference Proceedings", data: groupByYear(conferences) },
+  { title: "Technical Reports", data: groupByYear(reports) }
 ];
 ---
 
